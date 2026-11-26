@@ -1,0 +1,20 @@
+{
+  "name": "firework-xray-qc",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "礼花弹 X 光透视片智能质检系统（合成数据 + WebGL2 校正 + Worker 视觉分析）",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "eval": "tsx src/eval/harness.ts",
+    "eval:quick": "tsx src/eval/harness.ts --frames 8 --shells 20"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10"
+  }
+}
