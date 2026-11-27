@@ -1,0 +1,19 @@
+{
+  "name": "fireworks-xray-qc",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "礼花弹工业X光透视片智能质检系统（平场校正/珠子拆分/缺陷判断/双角度融合）",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "bench": "node --experimental-strip-types scripts/bench.ts",
+    "validate": "node --experimental-strip-types scripts/validate.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
